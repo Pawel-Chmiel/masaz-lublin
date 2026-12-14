@@ -5,14 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Masaż w Lublinie – Jakub Bogdał | Lipniewscy Rehabilitacja</title>
   <meta name="description" content="Masaż klasyczny, holistyczny, gorącymi kamieniami, Kobido, drenaż limfatyczny i masaż powięziowy. Lublin, ul. Głęboka 29. Zapisy przez Booksy.">
+  <!-- Wersja robocza: prosimy wyszukiwarki, żeby nie pokazywały tej strony. Usunąć po akceptacji. -->
+  <meta name="robots" content="noindex, nofollow">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+  <!-- Rysunki ikon. Facebook i Instagram na razie nigdzie nie prowadzą. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.500V6.800c0-.8.500-1.100 1.100-1.100H17V2.600l-2.700-.1c-3 0-4.100 1.900-4.100 4v2H7.500v3.400h2.700V22H14V11.900h2.700l.4-3.400z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2"/></symbol>
+    <symbol id="i-booksy" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 3h3.800v6.800c1-1 2.300-1.500 3.700-1.500 3.400 0 5.700 2.600 5.700 6.100S16.900 21 13.500 21c-1.500 0-2.800-.6-3.800-1.600V20.500H6zM12.500 11.600c-1.700 0-2.8 1.200-2.8 2.900s1.100 3 2.8 3 2.8-1.300 2.8-3-1.100-2.900-2.8-2.900z"/></symbol>
+    <symbol id="i-zegar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></g></symbol>
+    <symbol id="i-tarcza" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v5c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/><path d="M12 8v5"/><path d="M12 16.5v.1"/></g></symbol>
+    <defs>
+      <radialGradient id="kamien-1" cx="0.35" cy="0.25" r="0.85"><stop offset="0" stop-color="#b9b6a8"/><stop offset="1" stop-color="#4a493f"/></radialGradient>
+      <radialGradient id="kamien-2" cx="0.35" cy="0.25" r="0.85"><stop offset="0" stop-color="#f8e2ae"/><stop offset="1" stop-color="#8f7340"/></radialGradient>
+      <radialGradient id="kamien-3" cx="0.35" cy="0.25" r="0.85"><stop offset="0" stop-color="#e4d5ff"/><stop offset="1" stop-color="#6f5a99"/></radialGradient>
+      <radialGradient id="kamien-4" cx="0.35" cy="0.25" r="0.85"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8c8a80"/></radialGradient>
+    </defs>
+  </svg>
+
+  <!-- Wieża z kamieni. script.js wstawia ją nad tytułami i w przeciwwskazaniach. -->
+  <template id="kamienie">
+    <svg class="kamienie" viewBox="0 0 120 80" aria-hidden="true">
+      <ellipse cx="60" cy="76" rx="44" ry="4" fill="#000" opacity="0.35"/>
+      <g transform="rotate(-2 60 65)"><ellipse class="kamien" style="--kiedy:0.2s" cx="60" cy="65" rx="40" ry="11.5" fill="url(#kamien-1)"/></g>
+      <g transform="rotate(4 63 45)"><ellipse class="kamien" style="--kiedy:0.55s" cx="63" cy="45" rx="29" ry="10" fill="url(#kamien-2)"/></g>
+      <g transform="rotate(-6 58 28)"><ellipse class="kamien" style="--kiedy:0.9s" cx="58" cy="28" rx="20" ry="8.5" fill="url(#kamien-3)"/></g>
+      <g transform="rotate(5 61 14)"><ellipse class="kamien" style="--kiedy:1.25s" cx="61" cy="14" rx="11" ry="7" fill="url(#kamien-4)"/></g>
+    </svg>
+  </template>
+
+  <p class="robocza">Wersja robocza do akceptacji. To nie jest oficjalna strona gabinetu.</p>
+
   <header class="naglowek">
     <div class="kontener naglowek-wnetrze">
       <a href="#start" class="logo">
-        <img src="zdjecia/logo.jpg" alt="" width="40" height="40">
+        <img src="zdjecia/logo-bialy.png" alt="" width="55" height="43">
         <span>Masaż · Lipniewscy Rehabilitacja</span>
       </a>
       <button class="menu-przycisk" aria-label="Otwórz menu" aria-expanded="false">☰</button>
@@ -22,6 +52,11 @@
         <a href="#cennik">Cennik</a>
         <a href="#gabinet">Gabinet</a>
         <a href="#kontakt">Kontakt</a>
+        <div class="social">
+          <span class="ikona" role="img" aria-label="Facebook" title="Facebook"><svg><use href="#i-fb"/></svg></span>
+          <span class="ikona" role="img" aria-label="Instagram" title="Instagram"><svg><use href="#i-ig"/></svg></span>
+          <a class="ikona" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Booksy" title="Booksy"><svg><use href="#i-booksy"/></svg></a>
+        </div>
       </nav>
     </div>
   </header>
@@ -72,21 +107,70 @@
         <div class="karty">
           <article class="karta">
             <h4>Masaż klasyczny całego ciała</h4>
-            <p>Plecy, kark, ramiona, nogi i stopy. Rozluźnia spięte mięśnie, pobudza krążenie i przyspiesza regenerację. Nacisk dopasowany do Ciebie.</p>
-            <p class="karta-cena">140 zł · 60 min</p>
-            <details><summary>Przeciwwskazania</summary>Gorączka, ostre stany zapalne, choroby skóry, świeże urazy, zakrzepica, choroby nowotworowe, ciąża (I trymestr).</details>
+            <p class="karta-opis">Plecy, kark, ramiona, nogi i stopy. Rozluźnia spięte mięśnie, pobudza krążenie i przyspiesza regenerację. Nacisk dopasowany do Ciebie.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 min</span>
+              <span class="karta-cena">140 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Masaż klasyczny całego ciała">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Gorączka</li>
+                  <li style="--i:1">Ostre stany zapalne</li>
+                  <li style="--i:2">Choroby skóry</li>
+                  <li style="--i:3">Świeże urazy</li>
+                  <li style="--i:4">Zakrzepica</li>
+                  <li style="--i:5">Choroby nowotworowe</li>
+                  <li style="--i:6">Ciąża (I trymestr)</li>
+                </ul>
+              </div>
+            </details>
           </article>
           <article class="karta">
             <h4>Masaż holistyczny całego ciała</h4>
-            <p>Płynne, harmonijne ruchy na ciepłym olejku. Wycisza układ nerwowy, zmniejsza skutki stresu, poprawia sen.</p>
-            <p class="karta-cena">od 150 zł · 60 lub 90 min</p>
-            <details><summary>Przeciwwskazania</summary>Gorączka, infekcje, stany zapalne skóry, świeże urazy, choroby nowotworowe, ciąża (I trymestr).</details>
+            <p class="karta-opis">Płynne, harmonijne ruchy na ciepłym olejku. Wycisza układ nerwowy, zmniejsza skutki stresu, poprawia sen.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 lub 90 min</span>
+              <span class="karta-cena"><small>od</small> 150 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Masaż holistyczny całego ciała">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Gorączka</li>
+                  <li style="--i:1">Infekcje</li>
+                  <li style="--i:2">Stany zapalne skóry</li>
+                  <li style="--i:3">Świeże urazy</li>
+                  <li style="--i:4">Choroby nowotworowe</li>
+                  <li style="--i:5">Ciąża (I trymestr)</li>
+                </ul>
+              </div>
+            </details>
           </article>
           <article class="karta">
             <h4>Masaż gorącymi kamieniami wulkanicznymi</h4>
-            <p>Klasyczny masaż połączony z ciepłem kamieni bazaltowych. Szybko rozluźnia mięśnie, idealny w chłodne dni i przy dużym zmęczeniu.</p>
-            <p class="karta-cena">170 zł · 60 min</p>
-            <details><summary>Przeciwwskazania</summary>Ciąża, choroby serca i nadciśnienie, żylaki, zaburzenia czucia, stany zapalne, gorączka.</details>
+            <p class="karta-opis">Klasyczny masaż połączony z ciepłem kamieni bazaltowych. Szybko rozluźnia mięśnie, idealny w chłodne dni i przy dużym zmęczeniu.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 min</span>
+              <span class="karta-cena">170 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Masaż gorącymi kamieniami wulkanicznymi">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Ciąża</li>
+                  <li style="--i:1">Choroby serca i nadciśnienie</li>
+                  <li style="--i:2">Żylaki</li>
+                  <li style="--i:3">Zaburzenia czucia</li>
+                  <li style="--i:4">Stany zapalne</li>
+                  <li style="--i:5">Gorączka</li>
+                </ul>
+              </div>
+            </details>
           </article>
         </div>
 
@@ -94,14 +178,33 @@
         <div class="karty">
           <article class="karta">
             <h4>Masaż twarzy Kobido – naturalny lifting</h4>
-            <p>Japoński masaż twarzy, szyi, dekoltu i karku. Unosi owal twarzy, zmniejsza obrzęki, rozluźnia mięśnie mimiczne. Pomaga też przy napięciu szczęki i bruksizmie.</p>
-            <p class="karta-cena">200 zł · 60 min</p>
-            <details><summary>Przeciwwskazania</summary>Stany zapalne skóry, aktywny trądzik ropowiczy, opryszczka, gorączka, niedawne zabiegi medycyny estetycznej (botoks – min. 2 tyg., kwas hialuronowy – min. 4–6 tyg.).</details>
+            <p class="karta-opis">Japoński masaż twarzy, szyi, dekoltu i karku. Unosi owal twarzy, zmniejsza obrzęki, rozluźnia mięśnie mimiczne. Pomaga też przy napięciu szczęki i bruksizmie.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 min</span>
+              <span class="karta-cena">200 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Masaż twarzy Kobido – naturalny lifting">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Stany zapalne skóry</li>
+                  <li style="--i:1">Aktywny trądzik ropowiczy</li>
+                  <li style="--i:2">Opryszczka</li>
+                  <li style="--i:3">Gorączka</li>
+                  <li style="--i:4">Niedawne zabiegi medycyny estetycznej (botoks – min. 2 tyg., kwas hialuronowy – min. 4–6 tyg.)</li>
+                </ul>
+              </div>
+            </details>
           </article>
           <article class="karta">
             <h4>Manualny drenaż limfatyczny twarzy</h4>
-            <p>Twarz, szyja i dekolt. Świetny na opuchliznę wokół oczu, szybkie odświeżenie i poprawę owalu twarzy.</p>
-            <p class="karta-cena">100 zł · 30 min</p>
+            <p class="karta-opis">Twarz, szyja i dekolt. Świetny na opuchliznę wokół oczu, szybkie odświeżenie i poprawę owalu twarzy.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>30 min</span>
+              <span class="karta-cena">100 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Manualny drenaż limfatyczny twarzy">Umów na Booksy</a>
           </article>
         </div>
 
@@ -109,21 +212,67 @@
         <div class="karty">
           <article class="karta">
             <h4>Intensywny masaż pleców, karku i szyi</h4>
-            <p>Dla osób pracujących przy komputerze, kierowców i wszystkich ze sztywnym kręgosłupem. Szybka ulga i mniej napięciowych bólów głowy.</p>
-            <p class="karta-cena">100 zł · 30 min</p>
-            <details><summary>Przeciwwskazania</summary>Ostre stany zapalne, gorączka, świeże urazy i złamania, zaawansowana osteoporoza, przerwanie ciągłości skóry.</details>
+            <p class="karta-opis">Dla osób pracujących przy komputerze, kierowców i wszystkich ze sztywnym kręgosłupem. Szybka ulga i mniej napięciowych bólów głowy.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>30 min</span>
+              <span class="karta-cena">100 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Intensywny masaż pleców, karku i szyi">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Ostre stany zapalne</li>
+                  <li style="--i:1">Gorączka</li>
+                  <li style="--i:2">Świeże urazy i złamania</li>
+                  <li style="--i:3">Zaawansowana osteoporoza</li>
+                  <li style="--i:4">Przerwanie ciągłości skóry</li>
+                </ul>
+              </div>
+            </details>
           </article>
           <article class="karta">
             <h4>Masaż tkanek głębokich i powięziowy</h4>
-            <p>Mocny, powolny i precyzyjny. Rozluźnia przykurcze i przywraca ruchomość tkanek. Dla aktywnych i osób z przewlekłymi przeciążeniami.</p>
-            <p class="karta-cena">160 zł · 60 min</p>
-            <details><summary>Przeciwwskazania</summary>Stany zapalne, zakrzepica, tętniaki, świeże urazy, gorączka, nowotwory.</details>
+            <p class="karta-opis">Mocny, powolny i precyzyjny. Rozluźnia przykurcze i przywraca ruchomość tkanek. Dla aktywnych i osób z przewlekłymi przeciążeniami.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 min</span>
+              <span class="karta-cena">160 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Masaż tkanek głębokich i powięziowy">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Stany zapalne</li>
+                  <li style="--i:1">Zakrzepica</li>
+                  <li style="--i:2">Tętniaki</li>
+                  <li style="--i:3">Świeże urazy</li>
+                  <li style="--i:4">Gorączka</li>
+                  <li style="--i:5">Nowotwory</li>
+                </ul>
+              </div>
+            </details>
           </article>
           <article class="karta">
             <h4>Antycellulitowy masaż bańką chińską</h4>
-            <p>Masaż podciśnieniowy ud, pośladków lub brzucha. Pobudza krążenie i limfę, wygładza i ujędrnia skórę.</p>
-            <p class="karta-cena">90 zł · 30 min</p>
-            <details><summary>Przeciwwskazania</summary>Żylaki i skłonność do pękających naczynek, ciąża, menstruacja, zaburzenia krzepliwości krwi, stany zapalne skóry.</details>
+            <p class="karta-opis">Masaż podciśnieniowy ud, pośladków lub brzucha. Pobudza krążenie i limfę, wygładza i ujędrnia skórę.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>30 min</span>
+              <span class="karta-cena">90 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Antycellulitowy masaż bańką chińską">Umów na Booksy</a>
+            <details class="przeciw">
+              <summary><svg aria-hidden="true"><use href="#i-tarcza"/></svg><span>Przeciwwskazania</span></summary>
+              <div class="przeciw-tresc">
+                <ul>
+                  <li style="--i:0">Żylaki i skłonność do pękających naczynek</li>
+                  <li style="--i:1">Ciąża</li>
+                  <li style="--i:2">Menstruacja</li>
+                  <li style="--i:3">Zaburzenia krzepliwości krwi</li>
+                  <li style="--i:4">Stany zapalne skóry</li>
+                </ul>
+              </div>
+            </details>
           </article>
         </div>
 
@@ -131,8 +280,12 @@
         <div class="karty">
           <article class="karta">
             <h4>Manualny drenaż limfatyczny całościowy</h4>
-            <p>Godzinny zabieg na całe ciało. Pobudza krążenie limfy, pomaga przy zastojach wodnych i jako kuracja antycellulitowa. Do tego głęboko relaksuje.</p>
-            <p class="karta-cena">140 zł · 60 min</p>
+            <p class="karta-opis">Godzinny zabieg na całe ciało. Pobudza krążenie limfy, pomaga przy zastojach wodnych i jako kuracja antycellulitowa. Do tego głęboko relaksuje.</p>
+            <div class="karta-stopka">
+              <span class="karta-czas"><svg aria-hidden="true"><use href="#i-zegar"/></svg>60 min</span>
+              <span class="karta-cena">140 zł</span>
+            </div>
+            <a class="przycisk karta-umow" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Umów na Booksy: Manualny drenaż limfatyczny całościowy">Umów na Booksy</a>
           </article>
         </div>
       </div>
@@ -168,12 +321,12 @@
       <div class="kontener">
         <h2>Gabinet</h2>
         <div class="galeria">
-          <img src="zdjecia/galeria-5.jpg" alt="Stół do masażu i fototapeta z lawendą" loading="lazy">
-          <img src="zdjecia/galeria-3.jpg" alt="Gabinet z dyplomami na ścianie" loading="lazy">
-          <img src="zdjecia/galeria-6.jpg" alt="Biurko i miejsce do rozmowy z pacjentem" loading="lazy">
-          <img src="zdjecia/galeria-4.jpg" alt="Jasny gabinet terapii" loading="lazy">
-          <img src="zdjecia/galeria-7.jpg" alt="Gabinet ze stołem do terapii" loading="lazy">
-          <img src="zdjecia/galeria-2.jpg" alt="Stół do masażu" loading="lazy">
+          <a href="zdjecia/galeria-5.jpg" aria-label="Powiększ zdjęcie: Stół do masażu i fototapeta z lawendą"><img src="zdjecia/galeria-5.jpg" alt="Stół do masażu i fototapeta z lawendą" loading="lazy"></a>
+          <a href="zdjecia/galeria-3.jpg" aria-label="Powiększ zdjęcie: Gabinet z dyplomami na ścianie"><img src="zdjecia/galeria-3.jpg" alt="Gabinet z dyplomami na ścianie" loading="lazy"></a>
+          <a href="zdjecia/galeria-6.jpg" aria-label="Powiększ zdjęcie: Biurko i miejsce do rozmowy z pacjentem"><img src="zdjecia/galeria-6.jpg" alt="Biurko i miejsce do rozmowy z pacjentem" loading="lazy"></a>
+          <a href="zdjecia/galeria-4.jpg" aria-label="Powiększ zdjęcie: Jasny gabinet terapii"><img src="zdjecia/galeria-4.jpg" alt="Jasny gabinet terapii" loading="lazy"></a>
+          <a href="zdjecia/galeria-7.jpg" aria-label="Powiększ zdjęcie: Gabinet ze stołem do terapii"><img src="zdjecia/galeria-7.jpg" alt="Gabinet ze stołem do terapii" loading="lazy"></a>
+          <a href="zdjecia/galeria-2.jpg" aria-label="Powiększ zdjęcie: Stół do masażu"><img src="zdjecia/galeria-2.jpg" alt="Stół do masażu" loading="lazy"></a>
         </div>
       </div>
     </section>
@@ -183,9 +336,13 @@
       <div class="kontener kontakt">
         <div>
           <h2>Kontakt</h2>
-          <p><strong>Adres:</strong> ul. Głęboka 29, 20-612 Lublin</p>
-          <p><strong>Telefon:</strong> <a href="tel:[Telefon]">[Telefon]</a></p>
-          <p><strong>E-mail:</strong> <a href="mailto:[E-mail]">[E-mail]</a></p>
+          <p><strong>Adres:</strong> ul. Głęboka 29 (lokal 3), 20-612 Lublin</p>
+          <!-- Telefony i e-mail z lipniewscyrehabilitacja.pl. To kontakty do gabinetu, nie bezpośrednio do Jakuba Bogdała. -->
+          <p><strong>Telefon do gabinetu:</strong><br>
+            <a href="tel:+48514705105">514 705 105</a> · mgr Jakub Lipniewski<br>
+            <a href="tel:+48500606480">500 606 480</a> · mgr Ewa Lipniewska<br>
+            <small class="udogodnienia">Telefonicznie: pn.–pt. 9:00–18:00, sob. 10:00–14:00</small></p>
+          <p><strong>E-mail:</strong> <a href="mailto:ewalipniewska@gmail.com">ewalipniewska@gmail.com</a> · mgr Ewa Lipniewska</p>
           <p><strong>Facebook:</strong> <a href="https://www.facebook.com/lipniewscyrehabilitacja" target="_blank" rel="noopener">Lipniewscy Rehabilitacja</a></p>
           <p class="udogodnienia">🅿️ Parking · 💳 Płatność kartą</p>
           <h3>Godziny otwarcia</h3>
@@ -209,10 +366,27 @@
 
   <footer class="stopka">
     <div class="kontener">
+      <div class="social">
+        <span class="ikona" role="img" aria-label="Facebook" title="Facebook"><svg><use href="#i-fb"/></svg></span>
+        <span class="ikona" role="img" aria-label="Instagram" title="Instagram"><svg><use href="#i-ig"/></svg></span>
+        <a class="ikona" href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" target="_blank" rel="noopener" aria-label="Booksy" title="Booksy"><svg><use href="#i-booksy"/></svg></a>
+      </div>
       <p>© <span id="rok"></span> Lipniewscy Rehabilitacja · ul. Głęboka 29, Lublin</p>
       <p class="stopka-mala">Praktyka Fizjoterapeutyczna FizjoProfesjonal mgr Jakub Lipniewski</p>
+      <p class="stopka-mala">Grafika w tle: rycina anatomiczna, <a href="https://commons.wikimedia.org/wiki/File:An_%C3%A9corch%C3%A9_showing_the_first_layer_of_muscles;_front_and_bac_Wellcome_V0008005.jpg" target="_blank" rel="noopener">Wellcome Collection</a>, licencja <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, przerobiona</p>
     </div>
   </footer>
+
+  <!-- Duże zdjęcia (slider). Zdjęcia wstawia tu script.js. -->
+  <dialog class="slider" aria-label="Zdjęcia gabinetu">
+    <button type="button" class="slider-zamknij" aria-label="Zamknij">×</button>
+    <div class="slider-okno"><div class="slider-tasma"></div></div>
+    <div class="slider-panel">
+      <button type="button" class="slider-strzalka" data-krok="-1" aria-label="Poprzednie zdjęcie">‹</button>
+      <p class="slider-opis" aria-live="polite"></p>
+      <button type="button" class="slider-strzalka" data-krok="1" aria-label="Następne zdjęcie">›</button>
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
