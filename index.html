@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Imię i nazwisko] – Masaż [Miasto]</title>
+  <meta name="description" content="Gabinet masażu [Imię i nazwisko] w [Miasto]. Masaż klasyczny, relaksacyjny, sportowy. Zapisy: [Telefon].">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="naglowek">
+    <div class="kontener naglowek-wnetrze">
+      <a href="#start" class="logo">[Nazwa gabinetu]</a>
+      <button class="menu-przycisk" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="#o-mnie">O mnie</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEKCJA STARTOWA -->
+    <section id="start" class="baner">
+      <div class="kontener">
+        <h1>Masaż, po którym znowu chce się ruszać</h1>
+        <p>[Krótkie zdanie zachęty, np. „Profesjonalny masaż w spokojnej atmosferze, w centrum [Miasto]”.]</p>
+        <a href="#kontakt" class="przycisk">Umów wizytę</a>
+      </div>
+    </section>
+
+    <!-- O MNIE -->
+    <section id="o-mnie" class="sekcja">
+      <div class="kontener o-mnie">
+        <div class="zdjecie-miejsce" aria-label="Miejsce na zdjęcie">
+          [Tu będzie zdjęcie]
+        </div>
+        <div>
+          <h2>O mnie</h2>
+          <p>Nazywam się <strong>[Imię i nazwisko]</strong>. [Kilka zdań o sobie: od kiedy masujesz, jakie masz wykształcenie i kursy, z kim najczęściej pracujesz.]</p>
+          <p>[Coś osobistego: dlaczego to robisz, na co zwracasz uwagę podczas masażu.]</p>
+          <ul class="lista-atutow">
+            <li>[Kwalifikacja / dyplom]</li>
+            <li>[Liczba lat doświadczenia]</li>
+            <li>[Inny atut, np. dojazd do klienta]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="oferta" class="sekcja sekcja-jasna">
+      <div class="kontener">
+        <h2>Oferta</h2>
+        <div class="karty">
+          <article class="karta">
+            <h3>Masaż klasyczny</h3>
+            <p>[Opis: dla kogo, co daje.]</p>
+            <p class="karta-cena">od [cena] zł</p>
+          </article>
+          <article class="karta">
+            <h3>Masaż relaksacyjny</h3>
+            <p>[Opis: dla kogo, co daje.]</p>
+            <p class="karta-cena">od [cena] zł</p>
+          </article>
+          <article class="karta">
+            <h3>Masaż sportowy</h3>
+            <p>[Opis: dla kogo, co daje.]</p>
+            <p class="karta-cena">od [cena] zł</p>
+          </article>
+          <article class="karta">
+            <h3>[Inny rodzaj masażu]</h3>
+            <p>[Opis: dla kogo, co daje.]</p>
+            <p class="karta-cena">od [cena] zł</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENNIK -->
+    <section id="cennik" class="sekcja">
+      <div class="kontener">
+        <h2>Cennik</h2>
+        <table class="cennik">
+          <thead>
+            <tr><th>Usługa</th><th>Czas</th><th>Cena</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Masaż klasyczny</td><td>[30] min</td><td>[cena] zł</td></tr>
+            <tr><td>Masaż klasyczny</td><td>[60] min</td><td>[cena] zł</td></tr>
+            <tr><td>Masaż relaksacyjny</td><td>[60] min</td><td>[cena] zł</td></tr>
+            <tr><td>Masaż sportowy</td><td>[45] min</td><td>[cena] zł</td></tr>
+            <tr><td>[Inny rodzaj masażu]</td><td>[czas] min</td><td>[cena] zł</td></tr>
+          </tbody>
+        </table>
+        <p class="uwaga">[Np. „Płatność gotówką lub BLIK. Odwołanie wizyty najpóźniej 24 h wcześniej.”]</p>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="sekcja sekcja-jasna">
+      <div class="kontener kontakt">
+        <div>
+          <h2>Kontakt</h2>
+          <p><strong>Telefon:</strong> <a href="tel:[Telefon]">[Telefon]</a></p>
+          <p><strong>E-mail:</strong> <a href="mailto:[E-mail]">[E-mail]</a></p>
+          <p><strong>Adres:</strong> [Ulica i numer], [Kod pocztowy] [Miasto]</p>
+          <h3>Godziny przyjęć</h3>
+          <ul class="godziny">
+            <li><span>Poniedziałek – piątek</span><span>[9:00 – 19:00]</span></li>
+            <li><span>Sobota</span><span>[9:00 – 14:00]</span></li>
+            <li><span>Niedziela</span><span>[nieczynne]</span></li>
+          </ul>
+        </div>
+
+        <!-- Formularz na razie tylko wygląda. Nic nie wysyła, dopóki nie podłączymy go do usługi wysyłki. -->
+        <form class="formularz" id="formularz">
+          <h3>Napisz wiadomość</h3>
+          <label for="imie">Imię</label>
+          <input type="text" id="imie" name="imie" required>
+          <label for="telefon">Telefon lub e-mail</label>
+          <input type="text" id="telefon" name="kontakt" required>
+          <label for="wiadomosc">Wiadomość</label>
+          <textarea id="wiadomosc" name="wiadomosc" rows="4" placeholder="Np. jaki masaż i jaki termin Ci pasuje"></textarea>
+          <button type="submit" class="przycisk">Wyślij</button>
+          <p class="formularz-info" id="formularz-info" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="stopka">
+    <div class="kontener">
+      <p>© <span id="rok"></span> [Nazwa gabinetu] · [Miasto]</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

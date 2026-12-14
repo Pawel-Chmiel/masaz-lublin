@@ -1,0 +1,205 @@
+/* Kolory i podstawowe ustawienia. Zmień tu, a zmieni się na całej stronie. */
+:root {
+  --kolor-glowny: #4f7a6a;      /* spokojna zieleń */
+  --kolor-glowny-ciemny: #3a5c50;
+  --kolor-tla: #fbf9f6;
+  --kolor-tla-jasny: #f1ede6;
+  --kolor-tekstu: #2b2b2b;
+  --kolor-szary: #6b6b6b;
+  --zaokraglenie: 10px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--kolor-tekstu);
+  background: var(--kolor-tla);
+}
+
+h1, h2, h3 { line-height: 1.25; margin-top: 0; }
+h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+a { color: var(--kolor-glowny-ciemny); }
+
+.kontener {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* NAGŁÓWEK */
+.naglowek {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(251, 249, 246, 0.95);
+  border-bottom: 1px solid #e6e1d8;
+}
+.naglowek-wnetrze {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: var(--kolor-glowny-ciemny);
+}
+.menu { display: flex; gap: 24px; }
+.menu a { text-decoration: none; color: var(--kolor-tekstu); }
+.menu a:hover { color: var(--kolor-glowny); }
+.menu-przycisk {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* BANER */
+.baner {
+  padding: 110px 0 100px;
+  text-align: center;
+  background: linear-gradient(160deg, #e3ece7 0%, var(--kolor-tla) 70%);
+}
+.baner h1 { font-size: 2.6rem; max-width: 720px; margin: 0 auto 1rem; }
+.baner p { color: var(--kolor-szary); max-width: 560px; margin: 0 auto 2rem; }
+
+.przycisk {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--kolor-glowny);
+  color: #fff;
+  border: none;
+  border-radius: var(--zaokraglenie);
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.przycisk:hover { background: var(--kolor-glowny-ciemny); }
+
+/* SEKCJE */
+.sekcja { padding: 80px 0; }
+.sekcja-jasna { background: var(--kolor-tla-jasny); }
+
+/* O MNIE */
+.o-mnie {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 48px;
+  align-items: center;
+}
+.zdjecie-miejsce {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--zaokraglenie);
+  background: #dde5e0;
+  border: 2px dashed #a9bdb3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--kolor-szary);
+}
+.lista-atutow { padding-left: 1.2rem; }
+
+/* OFERTA */
+.karty {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.karta {
+  background: #fff;
+  padding: 24px;
+  border-radius: var(--zaokraglenie);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.karta p { color: var(--kolor-szary); }
+.karta-cena { font-weight: 700; color: var(--kolor-glowny-ciemny) !important; }
+
+/* CENNIK */
+.cennik {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: var(--zaokraglenie);
+  overflow: hidden;
+}
+.cennik th, .cennik td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+.cennik th { background: var(--kolor-glowny); color: #fff; font-weight: 600; }
+.cennik td:last-child, .cennik th:last-child { text-align: right; }
+.uwaga { color: var(--kolor-szary); font-size: 0.95rem; margin-top: 1rem; }
+
+/* KONTAKT */
+.kontakt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+.godziny { list-style: none; padding: 0; max-width: 360px; }
+.godziny li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dotted #ccc;
+}
+.formularz {
+  background: #fff;
+  padding: 28px;
+  border-radius: var(--zaokraglenie);
+  display: flex;
+  flex-direction: column;
+}
+.formularz label { font-size: 0.95rem; margin-top: 10px; }
+.formularz input, .formularz textarea {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 4px;
+}
+.formularz .przycisk { margin-top: 18px; align-self: flex-start; }
+.formularz-info { color: var(--kolor-glowny-ciemny); margin-bottom: 0; }
+
+/* STOPKA */
+.stopka {
+  padding: 28px 0;
+  text-align: center;
+  color: var(--kolor-szary);
+  font-size: 0.9rem;
+}
+
+/* TELEFON (wąski ekran) */
+@media (max-width: 760px) {
+  h2 { font-size: 1.6rem; }
+  .baner { padding: 70px 0 60px; }
+  .baner h1 { font-size: 1.9rem; }
+  .sekcja { padding: 56px 0; }
+  .o-mnie, .kontakt { grid-template-columns: 1fr; gap: 28px; }
+  .zdjecie-miejsce { max-width: 320px; }
+
+  .menu-przycisk { display: block; }
+  .menu {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--kolor-tla);
+    border-bottom: 1px solid #e6e1d8;
+  }
+  .menu.otwarte { display: flex; }
+  .menu a { padding: 14px 20px; border-top: 1px solid #eee; }
+}
