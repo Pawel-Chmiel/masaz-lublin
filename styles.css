@@ -96,16 +96,6 @@ a { color: var(--kolor-glowny-ciemny); }
   gap: 48px;
   align-items: center;
 }
-.zdjecie-miejsce {
-  aspect-ratio: 4 / 5;
-  border-radius: var(--zaokraglenie);
-  background: #dde5e0;
-  border: 2px dashed #a9bdb3;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--kolor-szary);
-}
 .lista-atutow { padding-left: 1.2rem; }
 
 /* OFERTA */
@@ -153,24 +143,6 @@ a { color: var(--kolor-glowny-ciemny); }
   padding: 6px 0;
   border-bottom: 1px dotted #ccc;
 }
-.formularz {
-  background: #fff;
-  padding: 28px;
-  border-radius: var(--zaokraglenie);
-  display: flex;
-  flex-direction: column;
-}
-.formularz label { font-size: 0.95rem; margin-top: 10px; }
-.formularz input, .formularz textarea {
-  font: inherit;
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  margin-top: 4px;
-}
-.formularz .przycisk { margin-top: 18px; align-self: flex-start; }
-.formularz-info { color: var(--kolor-glowny-ciemny); margin-bottom: 0; }
-
 /* STOPKA */
 .stopka {
   padding: 28px 0;
@@ -186,7 +158,6 @@ a { color: var(--kolor-glowny-ciemny); }
   .baner h1 { font-size: 1.9rem; }
   .sekcja { padding: 56px 0; }
   .o-mnie, .kontakt { grid-template-columns: 1fr; gap: 28px; }
-  .zdjecie-miejsce { max-width: 320px; }
 
   .menu-przycisk { display: block; }
   .menu {
@@ -202,4 +173,93 @@ a { color: var(--kolor-glowny-ciemny); }
   }
   .menu.otwarte { display: flex; }
   .menu a { padding: 14px 20px; border-top: 1px solid #eee; }
+}
+
+/* ===== Dodatki po wstawieniu danych z Booksy ===== */
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo img { border-radius: 8px; }
+
+.baner { text-align: left; padding: 70px 0; }
+.baner-wnetrze {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.baner h1, .baner p { margin-left: 0; }
+.nadtytul {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  color: var(--kolor-glowny) !important;
+  margin-bottom: 0.5rem !important;
+}
+.baner-przyciski { display: flex; flex-wrap: wrap; gap: 12px; }
+.przycisk-jasny {
+  background: transparent;
+  color: var(--kolor-glowny-ciemny);
+  border: 2px solid var(--kolor-glowny);
+}
+.przycisk-jasny:hover { background: var(--kolor-glowny); color: #fff; }
+.ocena { margin-top: 1.5rem !important; font-size: 0.95rem; }
+.baner-zdjecie {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--zaokraglenie);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.o-mnie-zdjecie {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--zaokraglenie);
+}
+
+.grupa {
+  font-size: 1.2rem;
+  color: var(--kolor-glowny-ciemny);
+  margin: 2rem 0 1rem;
+}
+.karta h4 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+.karta details { font-size: 0.85rem; color: var(--kolor-szary); }
+.karta summary { cursor: pointer; color: var(--kolor-glowny-ciemny); }
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.galeria img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--zaokraglenie);
+}
+
+.udogodnienia { color: var(--kolor-szary); }
+.rezerwacja {
+  background: var(--kolor-tla-jasny);
+  padding: 28px;
+  border-radius: var(--zaokraglenie);
+}
+.mapa {
+  width: 100%;
+  height: 240px;
+  border: 0;
+  border-radius: var(--zaokraglenie);
+  margin-top: 20px;
+  background: #e6e1d8;
+}
+.stopka p { margin: 0.3rem 0; }
+.stopka-mala { font-size: 0.8rem; }
+
+@media (max-width: 760px) {
+  .baner { padding: 40px 0; }
+  .baner-wnetrze { grid-template-columns: 1fr; gap: 28px; }
+  .baner-zdjecie { order: -1; }
+  .o-mnie-zdjecie { max-width: 360px; aspect-ratio: 4 / 3; }
+  .galeria { grid-template-columns: repeat(2, 1fr); }
+  .logo span { font-size: 1rem; }
 }

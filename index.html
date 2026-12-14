@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Imię i nazwisko] – Masaż [Miasto]</title>
-  <meta name="description" content="Gabinet masażu [Imię i nazwisko] w [Miasto]. Masaż klasyczny, relaksacyjny, sportowy. Zapisy: [Telefon].">
+  <title>Masaż w Lublinie – Jakub Bogdał | Lipniewscy Rehabilitacja</title>
+  <meta name="description" content="Masaż klasyczny, holistyczny, gorącymi kamieniami, Kobido, drenaż limfatyczny i masaż powięziowy. Lublin, ul. Głęboka 29. Zapisy przez Booksy.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="naglowek">
     <div class="kontener naglowek-wnetrze">
-      <a href="#start" class="logo">[Nazwa gabinetu]</a>
+      <a href="#start" class="logo">
+        <img src="zdjecia/logo.jpg" alt="" width="40" height="40">
+        <span>Masaż · Lipniewscy Rehabilitacja</span>
+      </a>
       <button class="menu-przycisk" aria-label="Otwórz menu" aria-expanded="false">☰</button>
       <nav class="menu">
         <a href="#o-mnie">O mnie</a>
         <a href="#oferta">Oferta</a>
         <a href="#cennik">Cennik</a>
+        <a href="#gabinet">Gabinet</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
@@ -25,27 +29,35 @@
   <main>
     <!-- SEKCJA STARTOWA -->
     <section id="start" class="baner">
-      <div class="kontener">
-        <h1>Masaż, po którym znowu chce się ruszać</h1>
-        <p>[Krótkie zdanie zachęty, np. „Profesjonalny masaż w spokojnej atmosferze, w centrum [Miasto]”.]</p>
-        <a href="#kontakt" class="przycisk">Umów wizytę</a>
+      <div class="kontener baner-wnetrze">
+        <div>
+          <p class="nadtytul">Gabinet masażu · Lublin</p>
+          <h1>Masaż, po którym znowu chce się ruszać</h1>
+          <p>Od relaksu na ciepłym olejku po mocny masaż powięziowy. Siłę nacisku zawsze dopasowuję do Ciebie.</p>
+          <div class="baner-przyciski">
+            <a href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" class="przycisk" target="_blank" rel="noopener">Umów wizytę na Booksy</a>
+            <a href="#oferta" class="przycisk przycisk-jasny">Zobacz ofertę</a>
+          </div>
+          <p class="ocena">★ 5.0 na Booksy · ul. Głęboka 29, Lublin</p>
+        </div>
+        <img class="baner-zdjecie" src="zdjecia/galeria-1.jpg" alt="Masaż pleców">
       </div>
     </section>
 
     <!-- O MNIE -->
     <section id="o-mnie" class="sekcja">
       <div class="kontener o-mnie">
-        <div class="zdjecie-miejsce" aria-label="Miejsce na zdjęcie">
-          [Tu będzie zdjęcie]
-        </div>
+        <!-- Na Booksy nie ma zdjęcia masażysty. Na razie zdjęcie gabinetu. -->
+        <img class="o-mnie-zdjecie" src="zdjecia/galeria-2.jpg" alt="Gabinet masażu z fototapetą z polem lawendy">
         <div>
           <h2>O mnie</h2>
-          <p>Nazywam się <strong>[Imię i nazwisko]</strong>. [Kilka zdań o sobie: od kiedy masujesz, jakie masz wykształcenie i kursy, z kim najczęściej pracujesz.]</p>
-          <p>[Coś osobistego: dlaczego to robisz, na co zwracasz uwagę podczas masażu.]</p>
+          <p>Nazywam się <strong>Jakub Bogdał</strong> i jestem masażystą w zespole <strong>Lipniewscy Rehabilitacja</strong> w Lublinie. [Kilka zdań od Jakuba: od kiedy masuje, jakie ma kursy, co lubi w tej pracy.]</p>
+          <p>Jeśli zależy Ci na odprężeniu, liftingu twarzy, masażu mięśniowo-powięziowym albo antycellulitowym, dobiorę zabieg do Twoich potrzeb. Siłę nacisku zawsze ustalamy razem.</p>
+          <p>W tym samym miejscu przyjmują też fizjoterapeuci: <strong>mgr Jakub Lipniewski</strong> (Master of Chiropractic, dolegliwości ortopedyczne) i <strong>mgr Ewa Lipniewska</strong> (fizjoterapia uroginekologiczna).</p>
           <ul class="lista-atutow">
-            <li>[Kwalifikacja / dyplom]</li>
-            <li>[Liczba lat doświadczenia]</li>
-            <li>[Inny atut, np. dojazd do klienta]</li>
+            <li>Masaże ciała, twarzy i drenaż limfatyczny</li>
+            <li>Nacisk dopasowany indywidualnie</li>
+            <li>Parking na miejscu, płatność kartą</li>
           </ul>
         </div>
       </div>
@@ -55,26 +67,72 @@
     <section id="oferta" class="sekcja sekcja-jasna">
       <div class="kontener">
         <h2>Oferta</h2>
+
+        <h3 class="grupa">Masaże relaksacyjne i klasyczne</h3>
         <div class="karty">
           <article class="karta">
-            <h3>Masaż klasyczny</h3>
-            <p>[Opis: dla kogo, co daje.]</p>
-            <p class="karta-cena">od [cena] zł</p>
+            <h4>Masaż klasyczny całego ciała</h4>
+            <p>Plecy, kark, ramiona, nogi i stopy. Rozluźnia spięte mięśnie, pobudza krążenie i przyspiesza regenerację. Nacisk dopasowany do Ciebie.</p>
+            <p class="karta-cena">140 zł · 60 min</p>
+            <details><summary>Przeciwwskazania</summary>Gorączka, ostre stany zapalne, choroby skóry, świeże urazy, zakrzepica, choroby nowotworowe, ciąża (I trymestr).</details>
           </article>
           <article class="karta">
-            <h3>Masaż relaksacyjny</h3>
-            <p>[Opis: dla kogo, co daje.]</p>
-            <p class="karta-cena">od [cena] zł</p>
+            <h4>Masaż holistyczny całego ciała</h4>
+            <p>Płynne, harmonijne ruchy na ciepłym olejku. Wycisza układ nerwowy, zmniejsza skutki stresu, poprawia sen.</p>
+            <p class="karta-cena">od 150 zł · 60 lub 90 min</p>
+            <details><summary>Przeciwwskazania</summary>Gorączka, infekcje, stany zapalne skóry, świeże urazy, choroby nowotworowe, ciąża (I trymestr).</details>
           </article>
           <article class="karta">
-            <h3>Masaż sportowy</h3>
-            <p>[Opis: dla kogo, co daje.]</p>
-            <p class="karta-cena">od [cena] zł</p>
+            <h4>Masaż gorącymi kamieniami wulkanicznymi</h4>
+            <p>Klasyczny masaż połączony z ciepłem kamieni bazaltowych. Szybko rozluźnia mięśnie, idealny w chłodne dni i przy dużym zmęczeniu.</p>
+            <p class="karta-cena">170 zł · 60 min</p>
+            <details><summary>Przeciwwskazania</summary>Ciąża, choroby serca i nadciśnienie, żylaki, zaburzenia czucia, stany zapalne, gorączka.</details>
+          </article>
+        </div>
+
+        <h3 class="grupa">Masaże twarzy</h3>
+        <div class="karty">
+          <article class="karta">
+            <h4>Masaż twarzy Kobido – naturalny lifting</h4>
+            <p>Japoński masaż twarzy, szyi, dekoltu i karku. Unosi owal twarzy, zmniejsza obrzęki, rozluźnia mięśnie mimiczne. Pomaga też przy napięciu szczęki i bruksizmie.</p>
+            <p class="karta-cena">200 zł · 60 min</p>
+            <details><summary>Przeciwwskazania</summary>Stany zapalne skóry, aktywny trądzik ropowiczy, opryszczka, gorączka, niedawne zabiegi medycyny estetycznej (botoks – min. 2 tyg., kwas hialuronowy – min. 4–6 tyg.).</details>
           </article>
           <article class="karta">
-            <h3>[Inny rodzaj masażu]</h3>
-            <p>[Opis: dla kogo, co daje.]</p>
-            <p class="karta-cena">od [cena] zł</p>
+            <h4>Manualny drenaż limfatyczny twarzy</h4>
+            <p>Twarz, szyja i dekolt. Świetny na opuchliznę wokół oczu, szybkie odświeżenie i poprawę owalu twarzy.</p>
+            <p class="karta-cena">100 zł · 30 min</p>
+          </article>
+        </div>
+
+        <h3 class="grupa">Masaże intensywne i modelujące</h3>
+        <div class="karty">
+          <article class="karta">
+            <h4>Intensywny masaż pleców, karku i szyi</h4>
+            <p>Dla osób pracujących przy komputerze, kierowców i wszystkich ze sztywnym kręgosłupem. Szybka ulga i mniej napięciowych bólów głowy.</p>
+            <p class="karta-cena">100 zł · 30 min</p>
+            <details><summary>Przeciwwskazania</summary>Ostre stany zapalne, gorączka, świeże urazy i złamania, zaawansowana osteoporoza, przerwanie ciągłości skóry.</details>
+          </article>
+          <article class="karta">
+            <h4>Masaż tkanek głębokich i powięziowy</h4>
+            <p>Mocny, powolny i precyzyjny. Rozluźnia przykurcze i przywraca ruchomość tkanek. Dla aktywnych i osób z przewlekłymi przeciążeniami.</p>
+            <p class="karta-cena">160 zł · 60 min</p>
+            <details><summary>Przeciwwskazania</summary>Stany zapalne, zakrzepica, tętniaki, świeże urazy, gorączka, nowotwory.</details>
+          </article>
+          <article class="karta">
+            <h4>Antycellulitowy masaż bańką chińską</h4>
+            <p>Masaż podciśnieniowy ud, pośladków lub brzucha. Pobudza krążenie i limfę, wygładza i ujędrnia skórę.</p>
+            <p class="karta-cena">90 zł · 30 min</p>
+            <details><summary>Przeciwwskazania</summary>Żylaki i skłonność do pękających naczynek, ciąża, menstruacja, zaburzenia krzepliwości krwi, stany zapalne skóry.</details>
+          </article>
+        </div>
+
+        <h3 class="grupa">Drenaż limfatyczny</h3>
+        <div class="karty">
+          <article class="karta">
+            <h4>Manualny drenaż limfatyczny całościowy</h4>
+            <p>Godzinny zabieg na całe ciało. Pobudza krążenie limfy, pomaga przy zastojach wodnych i jako kuracja antycellulitowa. Do tego głęboko relaksuje.</p>
+            <p class="karta-cena">140 zł · 60 min</p>
           </article>
         </div>
       </div>
@@ -89,52 +147,70 @@
             <tr><th>Usługa</th><th>Czas</th><th>Cena</th></tr>
           </thead>
           <tbody>
-            <tr><td>Masaż klasyczny</td><td>[30] min</td><td>[cena] zł</td></tr>
-            <tr><td>Masaż klasyczny</td><td>[60] min</td><td>[cena] zł</td></tr>
-            <tr><td>Masaż relaksacyjny</td><td>[60] min</td><td>[cena] zł</td></tr>
-            <tr><td>Masaż sportowy</td><td>[45] min</td><td>[cena] zł</td></tr>
-            <tr><td>[Inny rodzaj masażu]</td><td>[czas] min</td><td>[cena] zł</td></tr>
+            <tr><td>Masaż klasyczny całego ciała</td><td>60 min</td><td>140 zł</td></tr>
+            <tr><td>Masaż holistyczny całego ciała</td><td>60 min</td><td>150 zł</td></tr>
+            <tr><td>Masaż holistyczny całego ciała</td><td>90 min</td><td>200 zł</td></tr>
+            <tr><td>Masaż gorącymi kamieniami</td><td>60 min</td><td>170 zł</td></tr>
+            <tr><td>Masaż twarzy Kobido</td><td>60 min</td><td>200 zł</td></tr>
+            <tr><td>Drenaż limfatyczny twarzy</td><td>30 min</td><td>100 zł</td></tr>
+            <tr><td>Intensywny masaż pleców, karku i szyi</td><td>30 min</td><td>100 zł</td></tr>
+            <tr><td>Masaż tkanek głębokich i powięziowy</td><td>60 min</td><td>160 zł</td></tr>
+            <tr><td>Antycellulitowy masaż bańką chińską</td><td>30 min</td><td>90 zł</td></tr>
+            <tr><td>Drenaż limfatyczny całościowy</td><td>60 min</td><td>140 zł</td></tr>
           </tbody>
         </table>
-        <p class="uwaga">[Np. „Płatność gotówką lub BLIK. Odwołanie wizyty najpóźniej 24 h wcześniej.”]</p>
+        <p class="uwaga">Wizyty tylko po wcześniejszej rezerwacji. Aktualne promocje (np. do −20% na wybrane masaże) znajdziesz na Booksy. Można płacić kartą.</p>
+      </div>
+    </section>
+
+    <!-- GABINET -->
+    <section id="gabinet" class="sekcja sekcja-jasna">
+      <div class="kontener">
+        <h2>Gabinet</h2>
+        <div class="galeria">
+          <img src="zdjecia/galeria-5.jpg" alt="Stół do masażu i fototapeta z lawendą" loading="lazy">
+          <img src="zdjecia/galeria-3.jpg" alt="Gabinet z dyplomami na ścianie" loading="lazy">
+          <img src="zdjecia/galeria-6.jpg" alt="Biurko i miejsce do rozmowy z pacjentem" loading="lazy">
+          <img src="zdjecia/galeria-4.jpg" alt="Jasny gabinet terapii" loading="lazy">
+          <img src="zdjecia/galeria-7.jpg" alt="Gabinet ze stołem do terapii" loading="lazy">
+          <img src="zdjecia/galeria-2.jpg" alt="Stół do masażu" loading="lazy">
+        </div>
       </div>
     </section>
 
     <!-- KONTAKT -->
-    <section id="kontakt" class="sekcja sekcja-jasna">
+    <section id="kontakt" class="sekcja">
       <div class="kontener kontakt">
         <div>
           <h2>Kontakt</h2>
+          <p><strong>Adres:</strong> ul. Głęboka 29, 20-612 Lublin</p>
           <p><strong>Telefon:</strong> <a href="tel:[Telefon]">[Telefon]</a></p>
           <p><strong>E-mail:</strong> <a href="mailto:[E-mail]">[E-mail]</a></p>
-          <p><strong>Adres:</strong> [Ulica i numer], [Kod pocztowy] [Miasto]</p>
-          <h3>Godziny przyjęć</h3>
+          <p><strong>Facebook:</strong> <a href="https://www.facebook.com/lipniewscyrehabilitacja" target="_blank" rel="noopener">Lipniewscy Rehabilitacja</a></p>
+          <p class="udogodnienia">🅿️ Parking · 💳 Płatność kartą</p>
+          <h3>Godziny otwarcia</h3>
           <ul class="godziny">
-            <li><span>Poniedziałek – piątek</span><span>[9:00 – 19:00]</span></li>
-            <li><span>Sobota</span><span>[9:00 – 14:00]</span></li>
-            <li><span>Niedziela</span><span>[nieczynne]</span></li>
+            <li><span>Poniedziałek – piątek</span><span>8:00 – 20:00</span></li>
+            <li><span>Sobota</span><span>zamknięte</span></li>
+            <li><span>Niedziela</span><span>zamknięte</span></li>
           </ul>
         </div>
 
-        <!-- Formularz na razie tylko wygląda. Nic nie wysyła, dopóki nie podłączymy go do usługi wysyłki. -->
-        <form class="formularz" id="formularz">
-          <h3>Napisz wiadomość</h3>
-          <label for="imie">Imię</label>
-          <input type="text" id="imie" name="imie" required>
-          <label for="telefon">Telefon lub e-mail</label>
-          <input type="text" id="telefon" name="kontakt" required>
-          <label for="wiadomosc">Wiadomość</label>
-          <textarea id="wiadomosc" name="wiadomosc" rows="4" placeholder="Np. jaki masaż i jaki termin Ci pasuje"></textarea>
-          <button type="submit" class="przycisk">Wyślij</button>
-          <p class="formularz-info" id="formularz-info" hidden></p>
-        </form>
+        <div class="rezerwacja">
+          <h3>Umów wizytę</h3>
+          <p>Najszybciej zarezerwujesz termin przez Booksy. Wybierasz masaż, dzień i godzinę, a potwierdzenie przychodzi od razu.</p>
+          <a href="https://booksy.com/pl-pl/196250_lipniewscy-rehabilitacja_fizjoterapia_6832_lublin" class="przycisk" target="_blank" rel="noopener">Rezerwuj na Booksy</a>
+          <iframe class="mapa" title="Mapa dojazdu" loading="lazy"
+            src="https://www.google.com/maps?q=G%C5%82%C4%99boka+29,+20-612+Lublin&output=embed"></iframe>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="stopka">
     <div class="kontener">
-      <p>© <span id="rok"></span> [Nazwa gabinetu] · [Miasto]</p>
+      <p>© <span id="rok"></span> Lipniewscy Rehabilitacja · ul. Głęboka 29, Lublin</p>
+      <p class="stopka-mala">Praktyka Fizjoterapeutyczna FizjoProfesjonal mgr Jakub Lipniewski</p>
     </div>
   </footer>
 

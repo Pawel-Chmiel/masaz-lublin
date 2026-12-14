@@ -17,14 +17,3 @@ menu.querySelectorAll("a").forEach((link) => {
     menuPrzycisk.setAttribute("aria-expanded", false);
   });
 });
-
-// Formularz na razie niczego nie wysyła. Pokazujemy tylko informację,
-// żeby zadzwonić. Później można podłączyć usługę wysyłki wiadomości.
-const formularz = document.getElementById("formularz");
-const info = document.getElementById("formularz-info");
-
-formularz.addEventListener("submit", (zdarzenie) => {
-  zdarzenie.preventDefault();
-  info.textContent = "Formularz jeszcze nie działa. Zadzwoń lub napisz e-mail – dane są obok.";
-  info.hidden = false;
-});
