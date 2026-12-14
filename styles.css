@@ -86,7 +86,7 @@ a { color: var(--kolor-glowny-ciemny); }
 .przycisk:hover { background: var(--kolor-glowny-ciemny); }
 
 /* SEKCJE */
-.sekcja { padding: 80px 0; }
+.sekcja { padding: 80px 0; scroll-margin-top: 64px; } /* nagłówek nie zasłania tytułu po kliknięciu w menu */
 .sekcja-jasna { background: var(--kolor-tla-jasny); }
 
 /* O MNIE */
